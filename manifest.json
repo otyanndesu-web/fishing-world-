@@ -1,0 +1,1 @@
+{"name": "FISHING WORLD VII 神域覚醒", "short_name": "Fishing World", "start_url": "./index.html", "display": "standalone", "background_color": "#091526", "theme_color": "#10243b", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}], "scope": "./"}
